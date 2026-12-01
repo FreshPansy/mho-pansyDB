@@ -1,0 +1,10 @@
+<section id="esouSimulator" class="esou-live-summary" aria-labelledby="esouSimTitle">
+<div class="esou-sim-head"><h2 id="esouSimTitle">絵装効果シミュ</h2><span class="esou-count"><strong id="esouSelectedCount">0</strong> / 10枠</span><div class="esou-sim-actions"><button id="esouEditSelection">選択を編集</button><button id="esouUndo" disabled>元に戻す</button><button id="esouClear" disabled>全解除</button></div></div>
+<div class="esou-totals" aria-label="選択した効果の合計"><div><span>属性ダメージ</span><output id="esouElementTotal">0.00%</output></div><div><span>会心率</span><output id="esouCriticalTotal">0.00%</output></div><div><span>奥義チャージ効率</span><output id="esouChargeTotal">0.00%</output></div></div>
+<p id="esouSimStatus" class="esou-sim-status" role="status" aria-live="polite">表の数値をクリックして、10枠を選択してください。</p>
+<p id="esouActionStatus" class="esou-action-status" role="status" aria-live="polite" hidden></p>
+</section>
+<p class="esou-click-hint">表の数値をクリックすると1枠追加。同じ値も繰り返し選べます。1枚2枠・5枚でコスト12以内になる組み合わせを判定します。</p>
+<details id="esouSelectionDetails" class="esou-selection-details"><summary>選択した効果・2枠ずつの組み合わせ</summary><ol id="esouSelectedList" class="esou-selected-list"></ol><h3>組み合わせ例</h3><div id="esouPairList" class="esou-pair-list"></div><p id="esouPending" class="esou-pending" hidden></p></details>
+<p class="esou-core-note">コア特典はセット効果の必要枚数を1枚減らす効果です。装備コストは変わりません。このシミュは表のサブステータスを合計します。<a href="https://mhohub.com/ja/guides/visages/" target="_blank" rel="noopener">仕様の出典</a></p>
+<p id="esouStorageNote" class="esou-storage-note" role="status" hidden></p>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b2a"><title>日課チェック | MHO FIELD NOTES</title><style>:root{font-family:"Yu Gothic UI","Meiryo",system-ui,sans-serif;font-size:16px;color:#203631;background:#f3f5f2;--line:#dce3dc;--muted:#66766f}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,summary,input[type=checkbox]{cursor:pointer}button{border:1px solid #c9d5c7;border-radius:6px;background:#fff;color:#31553e;padding:8px 12px;font-size:14px}button:hover{background:#edf3e7}button:disabled{opacity:.45;cursor:default}a{color:#285b49;text-underline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #8ba94e;outline-offset:3px}[hidden]{display:none!important}input[type=checkbox]{width:20px;height:20px;accent-color:#456f42;flex-shrink:0;margin:0}.checklist-content{max-width:1260px}.intro{margin:4px 0 24px}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:700;margin:0 0 9px}h1{font-size:32px;line-height:1.4;margin:0 0 12px}h2{font-size:23px;line-height:1.5;margin:0}.lead{line-height:1.8;color:#566b60;margin:0}.storage-note{font-size:13px;color:var(--muted);line-height:1.6;margin:10px 0 0}.storage-note.error{color:#9d442a}.reset-strip{display:flex;flex-wrap:wrap;align-items:center;gap:18px 35px;background:#e8efdf;border:1px solid #d5dfc9;border-radius:9px;padding:17px 22px;margin-bottom:20px}.reset-strip div{display:grid;gap:5px}.reset-strip span{font-size:13px;color:#5c7251}.reset-strip strong{font-size:17px;font-variant-numeric:tabular-nums}.reset-strip p{font-size:14px;line-height:1.7;margin:0 0 0 auto}.check-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:15px 22px;margin-bottom:20px}.check-toolbar label{display:flex;align-items:center;gap:8px;font-size:14px}.check-toolbar button{margin-left:auto}.panel{background:#fff;border:1px solid var(--line);border-radius:10px}.settings{margin-bottom:18px}summary{padding:16px 20px;font-size:14px;font-weight:600;color:#416044}.settings-inner{padding:0 20px 20px}.settings p,.source-notes p,.source-notes li{font-size:14px;line-height:1.8}.visibility-lists{display:grid;grid-template-columns:1fr 1fr;gap:24px}.visibility-lists h3{font-size:16px;margin:8px 0 12px}.visibility-item{display:flex;align-items:center;gap:8px;margin-bottom:11px}.visibility-item label{font-size:14px;display:flex;align-items:center;gap:9px;min-width:0}.visibility-item button{margin-left:auto;flex-shrink:0;font-size:13px;padding:4px 8px}.settings form{border-top:1px solid var(--line);padding-top:20px;margin-top:18px}.settings form h2{font-size:17px}.add-fields{display:flex;align-items:end;gap:12px;margin-top:12px}.add-fields label{display:grid;gap:7px;font-size:14px}.add-fields label:first-child{flex:1}.add-fields input,.add-fields select,.task-details textarea{border:1px solid #bccbb9;border-radius:5px;background:#fff;padding:9px 10px;width:100%;min-width:0;color:#203631}.add-fields select{appearance:none;padding-right:30px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23506545' stroke-width='2'/%3E%3C/svg%3E");background-position:right 10px center;background-repeat:no-repeat}.add-fields button{background:#345c42;color:white;padding:10px 15px}.notice{font-size:14px;line-height:1.8;color:#60715c;margin:0 0 22px;max-width:1000px}.check-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.check-section{overflow:hidden;padding-bottom:16px}.section-head{padding:22px 22px 10px;display:flex;align-items:center;justify-content:space-between;gap:15px}.section-head .eyebrow{margin-bottom:3px}.progress-count{font-size:22px;color:#567547;font-variant-numeric:tabular-nums;white-space:nowrap}progress{display:block;width:calc(100% - 44px);height:6px;margin:0 22px;border:0;background:#e9eee5;border-radius:6px;overflow:hidden;accent-color:#739a50}progress::-webkit-progress-bar{background:#e9eee5}progress::-webkit-progress-value{background:#739a50}progress::-moz-progress-bar{background:#739a50}.period-label{font-size:13px;color:var(--muted);margin:10px 22px 18px;line-height:1.6}.task-group h3{font-size:14px;margin:0;padding:11px 22px;background:#f0f4eb;border-block:1px solid #e2e9dd;color:#4c6444}.task{padding:15px 22px 12px;border-bottom:1px solid #e9eee5}.task:last-child{border-bottom:0}.task-label{display:flex;align-items:flex-start;gap:11px;line-height:1.65;font-weight:600}.task-label input{margin-top:4px}.task-title{font-size:16px;overflow-wrap:anywhere}.task.is-done .task-title{color:#7e8a7b;text-decoration:line-through;text-decoration-thickness:1px}.task-description{font-size:14px;line-height:1.75;color:#687766;margin:6px 0 0 31px}.task-flags{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 0 31px}.badge{font-size:12px;line-height:1.5;border-radius:4px;padding:2px 7px;background:#edf1e8;color:#617257}.badge.warning{background:#fbf1db;color:#88652b}.badge.paid{background:#f0eafa;color:#775f8a}.badge.active{background:#e0efdf;color:#306037}.task-details{margin:7px 0 0 31px}.task-details summary{display:inline-block;padding:2px 0;font-size:12px;font-weight:400;text-decoration:underline;text-underline-offset:3px;color:#66775d}.task-details label{display:block;font-size:13px;margin:8px 0}.task-details textarea{display:block;resize:vertical;min-height:68px;font-size:14px;margin-top:6px}.task-sources{font-size:12px;line-height:1.8;margin:8px 0}.task-sources a{display:inline-block;margin-right:10px}.reset-button{display:block;margin:16px auto 0;background:transparent;font-size:13px}.empty{font-size:14px;padding:15px 22px;color:var(--muted)}.source-notes{margin-top:24px}.source-notes>div{padding:0 22px 18px}.source-notes ul{padding-left:20px}.source-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;line-height:1.8}footer{font-size:12px;color:#82907b;margin-top:28px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 18px;background:#193d2d;color:#fff;border-radius:7px;box-shadow:0 4px 20px #102b2a20;font-size:14px;max-width:calc(100vw - 30px);pointer-events:none;z-index:80}.toast:empty{display:none}@media(max-width:950px){.check-columns{grid-template-columns:1fr;max-width:700px}.check-toolbar button{margin-left:0}.reset-strip p{margin-left:0}}@media(max-width:600px){h1{font-size:25px}.reset-strip{padding:15px;gap:14px 25px}.reset-strip strong{font-size:15px}.reset-strip p{width:100%}.visibility-lists{grid-template-columns:1fr}.add-fields{flex-wrap:wrap}.add-fields label:first-child{flex-basis:100%}.add-fields button{flex:1}.section-head{padding:19px 16px 10px}.task{padding:14px 16px 12px}.task-group h3{padding-inline:16px}.period-label{margin-inline:16px}progress{width:calc(100% - 32px);margin-inline:16px}.check-toolbar{gap:13px 18px}.source-notes>div{padding-inline:16px}}
+
+.task-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:7px 14px;margin:7px 0 0 31px}
+.task-actions .task-details{flex:1;min-width:0;margin:0}
+.task-actions .task-details[open]{flex-basis:100%}
+.task-hide{font-size:14px;line-height:1.6;padding:2px 0;border:0;background:transparent;color:#66775d;text-decoration:underline;text-underline-offset:3px}
+.task-hide:hover{color:#31553e;background:#edf3e7}
+:root{--page-width:1650px;--site-header-height:78px}
+html{scrollbar-gutter:stable;scroll-padding-top:calc(var(--site-header-height) + 16px)}
+header.site-header{height:var(--site-header-height);min-height:0;position:sticky;top:0;z-index:40;display:block;padding:0;background:#102b2a;color:#fff;border-bottom:3px solid #c3d68f}
+.site-header .header-inner{height:100%;max-width:var(--page-width);margin:0 auto;padding:0 32px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:24px}
+.site-header .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-width:0}
+.site-header .brand svg{width:35px;height:35px;flex-shrink:0}
+.site-header .brand b{display:block;font:700 23px/1.2 Georgia,serif;letter-spacing:2px;white-space:nowrap}
+.site-header .brand small{display:block;font:400 10px/1.5 "Yu Gothic UI","Meiryo",system-ui,sans-serif;letter-spacing:2px;color:#b5c8ba;margin-top:4px;white-space:nowrap}
+.site-header .tool-nav{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:6px;min-width:0;margin:0;padding:0;background:none;border:0}
+.site-header .tool-nav a{display:block;color:#cad8d1;text-decoration:none;font:500 14px/1.5 "Yu Gothic UI","Meiryo",system-ui,sans-serif;padding:10px 15px;border-radius:6px;text-align:center;white-space:nowrap}
+.site-header .tool-nav a:hover{background:#ffffff12;color:#fff}
+.site-header .tool-nav a.current{background:#ffffff13;color:#e0edbd;font-weight:700;box-shadow:inset 0 -2px #c3d68f}
+.site-header a:focus-visible,.site-header button:focus-visible{outline:3px solid #c3d68f;outline-offset:3px}
+.site-header .site-actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;min-width:0}
+.site-header .site-local{font:400 12px/1.5 "Yu Gothic UI","Meiryo",system-ui,sans-serif;border:1px solid #597166;border-radius:20px;padding:5px 10px;color:#c7d6cd;white-space:nowrap}
+.site-header .mobile-toggle{display:none;background:#28433c;border:1px solid #53695a;border-radius:6px;color:#fff;font-size:12px;line-height:1.4;padding:7px 8px;white-space:nowrap;cursor:pointer}
+.page-shell{display:grid;grid-template-columns:310px minmax(0,1fr);gap:0;align-items:start;max-width:var(--page-width);margin:0 auto;min-height:calc(100vh - var(--site-header-height))}
+main.page-content{min-width:0;max-width:none;margin:0;padding:28px 38px 24px}
+main.reference-page{max-width:var(--page-width);margin:0 auto}
+.page-shell > #sidebar{top:var(--site-header-height);height:calc(100vh - var(--site-header-height));height:calc(100dvh - var(--site-header-height))}
+.simulator-shell > .search-panel{position:sticky;top:var(--site-header-height);height:calc(100vh - var(--site-header-height));height:calc(100dvh - var(--site-header-height));max-height:calc(100vh - var(--site-header-height));max-height:calc(100dvh - var(--site-header-height));display:flex;flex-direction:column;background:#fafbf8;border:0;border-right:1px solid var(--line);border-radius:0;padding:26px 16px}
+.simulator-shell .search-fields{flex:1;min-height:0;overflow-y:auto;scrollbar-gutter:stable;padding-right:8px;margin-right:-8px;overscroll-behavior-y:contain}
+.simulator-shell .search-actions{flex-shrink:0;margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+.simulator-shell .search-actions .hint{margin-bottom:0}
+.simulator-shell > .workspace{display:grid;gap:24px;align-content:start}
+.simulator-shell .workspace > *{order:0}
+.simulator-shell .workspace > .intro{margin:0 0 6px}
+.simulator-shell .workspace > .character-panel,.simulator-shell .workspace > .results-panel{margin-bottom:0}
+.simulator-shell .workspace > .data-notes{margin-top:4px}
+.simulator-shell .workspace > footer{margin:0}
+.simulator-shell{--default-skill-sidebar-width:310px;grid-template-columns:var(--skill-sidebar-width,var(--default-skill-sidebar-width)) 10px minmax(0,1fr)}
+.simulator-shell > .search-panel{border-right:0}
+.sidebar-resizer{position:sticky;top:var(--site-header-height);height:calc(100vh - var(--site-header-height));height:calc(100dvh - var(--site-header-height));cursor:col-resize;touch-action:none;background:#edf1e8;border-left:1px solid var(--line);border-right:1px solid var(--line);user-select:none}
+.sidebar-resizer::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:3px;height:48px;border-radius:3px;background:#a5b598}
+.sidebar-resizer:hover,.sidebar-resizer.dragging{background:#dfe9d2}
+.sidebar-resizer:hover::after,.sidebar-resizer.dragging::after{background:#5c7b43}
+.sidebar-resizer:focus-visible{outline:3px solid #7f9c54;outline-offset:-3px;background:#dfe9d2}
+html.resizing-skill-sidebar,html.resizing-skill-sidebar *{cursor:col-resize!important;user-select:none!important}
+@media(min-width:1400px){main.page-content{padding:32px 48px 24px}}
+@media(max-width:1280px){
+  :root{--site-header-height:124px}
+  .site-header .header-inner{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:58px minmax(0,1fr);padding:0 24px 9px;gap:0 16px}
+  .site-header .tool-nav{grid-column:1/-1;grid-row:2;margin:0}
+  .site-header .site-actions{grid-column:2;grid-row:1}
+  .site-header .site-local{display:none}
+}
+@media(max-width:1100px){
+  .page-shell{grid-template-columns:280px minmax(0,1fr)}
+  .simulator-shell{--default-skill-sidebar-width:280px;grid-template-columns:var(--skill-sidebar-width,var(--default-skill-sidebar-width)) 10px minmax(0,1fr)}
+  main.page-content{padding:22px 20px 24px}
+}
+@media(max-width:850px){
+  html{scroll-padding-top:16px}
+  header.site-header{position:relative}
+  .site-header .mobile-toggle{display:inline-flex;align-items:center}
+  .page-shell{display:block}
+  .sidebar-resizer{display:none}
+  main.page-content{padding:21px 15px 24px}
+  .page-shell > #sidebar{display:none;position:relative;top:auto;height:auto;max-height:60vh;border-right:0;border-bottom:1px solid var(--line);padding:20px 16px}
+  .page-shell > #sidebar.open{display:block}
+  .page-shell > #sidebar .monster-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .simulator-shell > .search-panel{position:static;top:auto;height:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:20px 16px}
+  .simulator-shell .search-fields{flex:initial;overflow:visible;margin-right:0;padding-right:0}
+}
+@media(max-width:560px){
+  :root{--site-header-height:148px}
+  .site-header .header-inner{grid-template-rows:56px minmax(0,1fr);padding:0 14px 8px;gap:0 8px}
+  .site-header .brand{gap:8px}
+  .site-header .brand svg{width:29px;height:29px}
+  .site-header .brand b{font-size:17px;letter-spacing:1.5px}
+  .site-header .brand small{font-size:8px;letter-spacing:1.2px}
+  .site-header .tool-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;width:100%;max-width:420px;justify-self:center}
+  .site-header .tool-nav a{font-size:12px;padding:8px 10px}
+  .simulator-shell > .workspace{gap:18px}
+}
+
+</style></head><body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="MHO FIELD NOTES ホーム"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 35 11v18L20 38 5 29V11Z" stroke="#d8ec99" fill="none" stroke-width="1.5"/><path d="m13 27 3-15 4 7 4-7 3 15-7-4Z" fill="#d8ec99"/></svg><span><b>MHO FIELD NOTES</b><small>MONSTER HUNTER OUTLANDERS</small></span></a><nav class="tool-nav" aria-label="ツール切り替え"><a id="dbLink" href="index.html">肉質情報</a><a id="simulatorLink" href="simulator.html">スキルシミュレータ</a><a id="esouLink" href="esou-theory.html">絵装理論値</a><a id="checklistLink" href="checklist.html" class="current" aria-current="page">日課チェック</a></nav><div class="site-actions"><span class="site-local">LOCAL EDITION</span></div></div></header>
+<main class="page-content reference-page">
+<div class="checklist-content">
+<section class="intro"><p class="eyebrow">DAILY / WEEKLY CHECKLIST</p><h1>デイリー／ウィークリーチェック</h1><p class="lead">狩猟、物資、受取、交換。今日と今週の取り忘れをひとつずつ。</p><p class="storage-note" id="storageStatus">チェック・表示設定・メモは、このブラウザに自動保存されます。</p></section>
+<div class="reset-strip"><div><span>日課の次回更新</span><strong id="dailyReset">—</strong></div><div><span>週課の次回更新</span><strong id="weeklyReset">—</strong></div><p>日本時間 / 毎朝5:00・月曜5:00<br><span>融光種討伐の2項目は金曜5:00に更新</span></p></div>
+<div class="check-toolbar" aria-label="表示条件"><label><input type="checkbox" id="unfinishedFilter">未完了だけ</label><label><input type="checkbox" id="missableFilter">見逃し注意だけ</label><label><input type="checkbox" id="hidePaid">課金関連を隠す</label><button type="button" id="undo" disabled>直前の操作を戻す</button></div>
+<details class="settings panel" id="settings"><summary>項目の表示・追加</summary><div class="settings-inner"><p>未解放・対象外の項目は表示をOFFにできます。非表示の項目は達成数から外れます。</p><div class="visibility-lists" id="visibilityLists"></div><form id="addTask"><h2>自分の項目を追加</h2><div class="add-fields"><label>項目名<input id="customTitle" type="text" maxlength="100" required placeholder="例：育成したいキャラの素材回収"></label><label>周期<select id="customScope"><option value="daily">デイリー</option><option value="weekly">ウィークリー</option></select></label><button type="submit">追加</button></div></form></div></details>
+<p class="notice">「全狩り」は日ごとの巡回記録です。モンスターの再出現時刻を示すものではありません。課金商品の項目は、契約中・購入予定のものだけ使えます。</p>
+<div class="check-columns" id="checkColumns"><section class="check-section panel" data-scope="daily" aria-labelledby="dailyTitle"><div class="section-head"><div><p class="eyebrow">DAILY</p><h2 id="dailyTitle">デイリー</h2></div><strong class="progress-count" id="dailyCount">0 / 0</strong></div><progress id="dailyProgress" max="1" value="0" aria-label="デイリーの達成数"></progress><p class="period-label" id="dailyPeriod"></p><div id="dailyItems"></div><p class="empty" id="dailyEmpty" hidden>表示条件に合う項目はありません。</p><button type="button" class="reset-button" data-reset="daily">デイリーのチェックを外す</button></section><section class="check-section panel" data-scope="weekly" aria-labelledby="weeklyTitle"><div class="section-head"><div><p class="eyebrow">WEEKLY</p><h2 id="weeklyTitle">ウィークリー</h2></div><strong class="progress-count" id="weeklyCount">0 / 0</strong></div><progress id="weeklyProgress" max="1" value="0" aria-label="ウィークリーの達成数"></progress><p class="period-label" id="weeklyPeriod"></p><div id="weeklyItems"></div><p class="empty" id="weeklyEmpty" hidden>表示条件に合う項目はありません。</p><button type="button" class="reset-button" data-reset="weekly">ウィークリーのチェックを外す</button></section></div>
+<details class="source-notes panel"><summary>更新ルール・情報の出典</summary><div><p>確認日：2026年12月1日。ゲーム内の開催期間・残数・交換期限を優先してください。各項目の「詳細・メモ」から出典も開けます。</p><ul><li>日課は毎朝5:00、通常の週課は月曜5:00にチェック欄が切り替わります。ページを開き直したときも更新されます。</li><li>融光種討伐は金曜5:00〜月曜4:59、交換は次の金曜4:59まで。参加と交換のチェックを金曜5:00まで保持します。</li><li>全狩り、メール、購入予定商品、月間枠・期間限定報酬の点検は、取り忘れ防止の確認項目です。商品ごとの販売期間や月次更新を、週課の更新時刻と同一視しないでください。</li><li>メモと表示設定は周期が変わっても残ります。ゲームの達成状況との自動連携はありません。</li></ul><div id="sourceLinks"></div></div></details>
+<noscript><p>チェックリストの操作にはJavaScriptを有効にしてください。</p></noscript>
+<footer>MHO FIELD NOTES · 非公式・ローカル参照用</footer>
+</div></main><div class="toast" id="status" role="status" aria-live="polite"></div>
+<script>const CHECKLIST_DATA={"checkedAt":"2026-12-01","sources":{"guide":{"label":"GameWith：日課・週課","url":"https://gamewith.jp/mhoutlanders/531926"},"altema":{"label":"アルテマ：日課・物資・交換","url":"https://altema.jp/mhoutlanders/mainiti"},"daily":{"label":"Game8：毎日・毎週やること","url":"https://game8.jp/mhoutlanders/784131"},"pass":{"label":"GameWith：ぐんぐん炉・更新時刻","url":"https://gamewith.jp/mhoutlanders/574307"},"paid":{"label":"Game8：課金商品","url":"https://game8.jp/mhoutlanders/787532"},"weekend":{"label":"GameDictionaly：週末の開催・交換期限","url":"https://www.gamedictionaly.com/monster-hunter-outlanders/daily-weekly/"},"ecology":{"label":"GameWith：匿名依頼・フレンドの生態情報","url":"https://gamewith.jp/mhoutlanders/587111"},"gunzan":{"label":"つむりのMHOブログ：群山到達後の実機ミッション画面","url":"https://game.takatumuri.com/a-storm-sweeping-across-the-mountains/"},"expedition":{"label":"GameWith：遠征の週間リセット報酬","url":"https://gamewith.jp/mhoutlanders/575841"},"sharp":{"label":"GameWith：鋭精チャレンジ・バウンティ","url":"https://gamewith.jp/mhoutlanders/576744"}},"items":[{"id":"d-proposal","scope":"daily","group":"受取・育成","title":"冒険提案を達成し、活躍度報酬を受取","detail":"活躍度120を目安に、達成後の報酬ボタンまで確認。","sources":["daily"]},{"id":"d-gunzan-slash","scope":"daily","group":"群山のデイリーミッション","title":"群山：切断系統のミッションを達成","detail":"百錬の証「群山を越える嵐」到達後。切断系統の武器でLv15以上の大型を1回狩猟。現在の指定条件も確認。","missable":true,"sources":["gunzan"]},{"id":"d-gunzan-blunt","scope":"daily","group":"群山のデイリーミッション","title":"群山：打撃系統のミッションを達成","detail":"百錬の証「群山を越える嵐」到達後。打撃系統の武器でLv15以上の大型を1回狩猟。現在の指定条件も確認。","missable":true,"sources":["gunzan"]},{"id":"d-gunzan-ammo","scope":"daily","group":"群山のデイリーミッション","title":"群山：弾系統のミッションを達成","detail":"百錬の証「群山を越える嵐」到達後。弾系統の武器でLv15以上の大型を1回狩猟。現在の指定条件も確認。","missable":true,"sources":["gunzan"]},{"id":"d-energy","scope":"daily","group":"受取・育成","title":"エナジー消費・狩猟依頼","detail":"自然回復分があふれる前に必要な育成素材を回収。","sources":["guide"]},{"id":"d-trial","scope":"daily","group":"受取・育成","title":"遠征の試練のチケットを消化","detail":"21階層以降のチケットは毎日3枚補充、所持上限6枚。","sources":["guide"]},{"id":"d-anonymous","scope":"daily","group":"解放後の追加日課","title":"匿名依頼の当日報酬枠・依頼書を確認","detail":"対象コンテンツの解放後、周回する場合に確認。高レア報酬は1日エピック4回・レジェンド2回まで。交換前に当日の残り枠と依頼書の期限を確認。","missable":true,"sources":["ecology"]},{"id":"d-bounty-refresh","scope":"daily","group":"解放後の追加日課","title":"鋭精バウンティの内容を確認・必要なら切替","detail":"鋭精チャレンジ解放後。難しい未達成バウンティは1日1回切替可能。挑戦する前に内容を確認。","missable":true,"sources":["sharp"]},{"id":"d-pass","scope":"daily","group":"受取・育成","title":"ぐんぐん炉のデイリー・報酬受取","detail":"達成済みクエストと、解放済みの報酬を回収。","sources":["pass"]},{"id":"d-investigation","scope":"daily","group":"受取・育成","title":"連続調査狩猟のデイリー宝箱を回収","detail":"その日の宝箱3個の受取状況を確認。","sources":["daily"]},{"id":"d-events","scope":"daily","group":"受取・育成","title":"イベントのログイン・デイリー報酬","detail":"イベントごとに受取画面を開き、当日分を確認。","missable":true,"sources":["guide"]},{"id":"d-guild-supply","scope":"daily","group":"受取・育成","title":"冒険団の無料デイリー支給品","detail":"冒険団に所属している場合に受取。","missable":true,"sources":["daily"]},{"id":"d-gifts","scope":"daily","group":"受取・育成","title":"育成中のキャラへギフトを贈る","detail":"1キャラにつき1日5個まで。絆を上げたいキャラを確認。","missable":true,"sources":["altema"]},{"id":"d-ecology","scope":"daily","group":"受取・育成","title":"フレンドの生態情報を受取・狩猟","detail":"不足するモンスターはフレンドの生態情報も確認。生態情報を使った狩猟は1日5件まで。","missable":true,"sources":["ecology"]},{"id":"d-gather","scope":"daily","group":"受取・育成","title":"出張採取施設の収穫・再稼働確認","detail":"作業が終わった施設の素材を回収。","sources":["daily"]},{"id":"d-mail","scope":"daily","group":"受取・育成","title":"メール・期限の近い受取を確認","detail":"未受取の配布物、補填、イベント報酬の期限を確認する習慣用。","missable":true},{"id":"d-free-shop","scope":"daily","group":"物資・ショップ","title":"ショップのデイリー無料枠を受取","detail":"無料支給品・無料ギフトなど、表示されている当日分を回収。","missable":true,"sources":["daily"]},{"id":"d-trolley","scope":"daily","group":"物資・ショップ","title":"トラリーの通常物資を確認・購入","detail":"回復薬など不足品と購入残数を確認。通常物資の更新周期は攻略資料に差があるため、店内表示を優先。","missable":true,"sources":["altema"]},{"id":"d-trolley-limited","scope":"daily","group":"物資・ショップ","title":"トラリーの期間限定物資を確認・購入","detail":"販売枠は12:00〜23:59。重ね着や絵装BOXなども、入荷していれば在庫と交換条件を確認。","window":"trolley","missable":true,"sources":["altema"]},{"id":"d-monthly-claim","scope":"daily","group":"物資・ショップ","title":"月額プランなど購入済み商品の当日受取","detail":"有効な月額プラン・有償ログイン商品がある場合に、その日の報酬を回収。","paid":true,"missable":true,"sources":["paid"]},{"id":"d-paid","scope":"daily","group":"物資・ショップ","title":"購入予定のデイリー課金商品を確認・購入","detail":"予定商品の残数・販売期限を確認。利用している公式Webストアも点検し、購入対象はメモに記録できます。","paid":true,"missable":true,"sources":["paid"]},{"id":"d-field-trees","scope":"daily","group":"フィールドモンスター全狩り","title":"巨木の原野の大型モンスターを全狩り","detail":"解放済みの範囲を一巡。残った個体はメモへ。日ごとの巡回記録用です。","habit":true},{"id":"d-field-sand","scope":"daily","group":"フィールドモンスター全狩り","title":"熱砂の平原の大型モンスターを全狩り","detail":"解放済みの範囲を一巡。未解放なら表示設定で外せます。","habit":true},{"id":"d-field-depths","scope":"daily","group":"フィールドモンスター全狩り","title":"朽ち果ての淵の大型モンスターを全狩り","detail":"解放済みの範囲を一巡。未解放なら表示設定で外せます。","habit":true},{"id":"d-field-reef","scope":"daily","group":"フィールドモンスター全狩り","title":"瑰麗岩礁の大型モンスターを全狩り","detail":"解放済みの範囲を一巡。未解放なら表示設定で外せます。","habit":true},{"id":"w-proposal","scope":"weekly","group":"狩猟・育成","title":"冒険提案のウィークリー報酬を受取","detail":"日々の活躍で貯まった週の報酬を最後まで確認。","sources":["guide"]},{"id":"w-guild-party","scope":"weekly","group":"狩猟・育成","title":"冒険団パーティの宝箱を週3個回収","detail":"宝箱は週に3個。12:00〜14:00／18:00〜20:00のパーティで回収し、3個受け取ったらチェック。","window":"party","sources":["guide"],"limitSource":"ユーザー確認（2026-12-01）：宝箱は週3個"},{"id":"w-pass","scope":"weekly","group":"狩猟・育成","title":"ぐんぐん炉のウィークリーを達成・受取","detail":"週のクエストと無料・購入済み有償報酬の未受取を確認。","sources":["pass"]},{"id":"w-expedition-reset","scope":"weekly","group":"狩猟・育成","title":"遠征の道の週間リセット報酬を受取","detail":"リセットチケットは月曜5:00に1枚補充。週の到達層を進めてから、クリア済みステージの報酬を再受取。日課の遠征チケットとは別枠。","missable":true,"sources":["expedition","daily"]},{"id":"w-event-missions","scope":"weekly","group":"狩猟・育成","title":"開催中イベントのウィークリーミッション","detail":"週クエストがあるイベントの達成・受取を確認。イベント独自の終了日や更新時刻はゲーム内表示を優先。","missable":true,"sources":["daily"]},{"id":"w-visage","scope":"weekly","group":"狩猟・育成","title":"フィールド絵装の週間獲得枠を確認","detail":"絵装の確定報酬には週上限があります。全狩りの進捗とは別に残り回数を確認。","missable":true,"sources":["guide"]},{"id":"w-rush","scope":"weekly","group":"狩猟・育成","title":"突竜チャレンジの入場券消化・交換","detail":"月曜5:00に入場券3枚補充。挑戦後は報酬受取と突竜交換の週限定枠も確認。","sources":["daily","guide"]},{"id":"w-group","scope":"weekly","group":"狩猟・育成","title":"群竜チャレンジ（マスター）の隔週報酬を確認","detail":"ステージは2週間ごとに更新。週1回の点検用として、現在の期間内に未達成・未受取がないか確認。チェック欄は月曜5:00に更新。","sources":["altema"]},{"id":"w-arena","scope":"weekly","group":"狩猟・育成","title":"闘技大会のソロ・パーティ報酬","detail":"両方の未達成ランク・未受取報酬を確認。","sources":["altema"]},{"id":"w-assist","scope":"weekly","group":"狩猟・育成","title":"共闘ポイントの獲得・アシスト交換","detail":"週の獲得上限と、交換したい商品の残数を確認。","sources":["guide"]},{"id":"w-sharp","scope":"weekly","group":"狩猟・育成","title":"鋭精チャレンジのパス消化・バウンティ報酬","detail":"月曜5:00にパス3枚補充。挑戦と週のバウンティを進め、追加報酬も回収。所持上限・シーズン終了時の期限を確認。","missable":true,"sources":["sharp","weekend"]},{"id":"w-trolley","scope":"weekly","group":"物資・ショップ・期限","title":"トラリーの週限定素材を購入","detail":"鉱石・骨・料理素材など、必要な素材の週の購入残数を確認。","missable":true,"sources":["altema"]},{"id":"w-free","scope":"weekly","group":"物資・ショップ・期限","title":"ウィークリー無料パックを受取","detail":"ショップのセレクト系パックにある無料枠も確認。","missable":true,"sources":["guide"]},{"id":"w-guild-free","scope":"weekly","group":"物資・ショップ・期限","title":"冒険団ショップの無料ゼニーを受取","detail":"冒険団ショップ内の週更新の無料枠を確認。","missable":true,"sources":["guide"]},{"id":"w-research","scope":"weekly","group":"物資・ショップ・期限","title":"調査ポイント錬金・週限定交換","detail":"調査ポイントの獲得状況と、錬金の交換可能数を確認。","missable":true,"sources":["altema"]},{"id":"w-paid","scope":"weekly","group":"物資・ショップ・期限","title":"購入予定のウィークリー課金商品を確認・購入","detail":"ウィークリーセレクトなど、ゲーム内・利用中の公式Webストアで予定商品の残数と販売期限を確認。","paid":true,"missable":true,"sources":["paid"]},{"id":"w-monthly","scope":"weekly","group":"物資・ショップ・期限","title":"月間無料枠・月間交換の残りを確認","detail":"月替わり前の点検用。月間パックの無料枠、各交換所の月限定招集券など。チェック欄は週ごとに更新します。","missable":true,"sources":["weekend","guide"]},{"id":"w-expiry","scope":"weekly","group":"物資・ショップ・期限","title":"イベント・シーズン終了前の交換と報酬","detail":"限定ショップ、イベント通貨、依頼書、ぐんぐん炉の終了日を確認。未使用分や終了日はメモへ。","missable":true,"sources":["weekend"]},{"id":"w-guild-arena","scope":"weekly","group":"週末の開催枠","title":"冒険団闘技場に参加・報酬確認","detail":"土曜20:15開始。所属冒険団の参加予定も確認。","window":"guild-arena","sources":["weekend"]},{"id":"f-hunt","scope":"weekly","cycle":"friday","group":"週末の開催枠","title":"融光種討伐に参加・目標報酬を獲得","detail":"金曜5:00〜月曜4:59開催。チェック欄は次の金曜5:00に更新。","window":"weekend-hunt","missable":true,"sources":["weekend"]},{"id":"f-exchange","scope":"weekly","cycle":"friday","group":"週末の開催枠","title":"融光種討伐の報酬を期限内に交換","detail":"討伐後の交換期限は次の金曜4:59。月曜を過ぎても交換欄のチェックを保持します。","missable":true,"sources":["weekend"]}]};</script><script>(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.MHOChecklist=api})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+  const DAY=86400000,OFFSET=4*3600000;
+  function period(cycle,now=Date.now()){
+    const date=new Date(Number(now)+OFFSET);let start=Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate())-OFFSET;
+    if(cycle!=='daily')start-=((date.getUTCDay()-(cycle==='friday'?5:1)+7)%7)*DAY;
+    return {key:new Date(start+OFFSET).toISOString().slice(0,10),start,end:start+(cycle==='daily'?DAY:7*DAY)};
+  }
+  const cycle=item=>item.cycle||(item.scope==='daily'?'daily':'weekly');
+  const blank=()=>({version:1,checks:{},hidden:[],notes:{},custom:[],settings:{hidePaid:false,unfinished:false,missable:false}});
+  function normalize(raw,data){
+    const state=blank();if(!raw||typeof raw!=='object'||Array.isArray(raw))return state;
+    if(Array.isArray(raw.custom))state.custom=raw.custom.filter(item=>item&&typeof item.id==='string'&&/^custom-[\w-]{1,80}$/.test(item.id)&&['daily','weekly'].includes(item.scope)&&typeof item.title==='string'&&item.title.trim()).slice(0,100).map(item=>({id:item.id,scope:item.scope,group:'自分の項目',title:item.title.trim().slice(0,100),detail:'自分で追加したチェック項目。',custom:true})).filter((item,i,all)=>all.findIndex(other=>other.id===item.id)===i);
+    const valid=new Set([...data.items,...state.custom].map(item=>item.id));
+    for(const [id,value]of Object.entries(raw.checks||{}))if(valid.has(id)&&value&&/^\d{4}-\d{2}-\d{2}$/.test(value.period)&&typeof value.done==='boolean')state.checks[id]={period:value.period,done:value.done};
+    for(const [id,value]of Object.entries(raw.notes||{}))if(valid.has(id)&&typeof value==='string')state.notes[id]=value.slice(0,500);
+    // Keep notes and visibility when the party task moves from daily to weekly.
+    // Daily participation alone does not complete the new three-chest weekly task.
+    if(valid.has('w-guild-party')&&!Object.hasOwn(state.notes,'w-guild-party')&&typeof raw.notes?.['d-guild-party']==='string')state.notes['w-guild-party']=raw.notes['d-guild-party'].slice(0,500);
+    if(Array.isArray(raw.hidden))state.hidden=[...new Set(raw.hidden.map(id=>id==='d-guild-party'&&valid.has('w-guild-party')?'w-guild-party':id).filter(id=>valid.has(id)))];
+    for(const key of Object.keys(state.settings))state.settings[key]=raw.settings?.[key]===true;
+    return state;
+  }
+  const all=(data,state)=>[...data.items,...state.custom];
+  const checked=(state,item,now)=>state.checks[item.id]?.period===period(cycle(item),now).key&&state.checks[item.id]?.done===true;
+  function setChecked(state,item,done,now){state.checks[item.id]={period:period(cycle(item),now).key,done:!!done};}
+  const enabled=(state,item)=>!state.hidden.includes(item.id)&&!(state.settings.hidePaid&&item.paid);
+  function stats(state,items,now){const tasks=items.filter(item=>enabled(state,item));return {total:tasks.length,done:tasks.filter(item=>checked(state,item,now)).length};}
+  function windowStatus(item,now=Date.now()){
+    const date=new Date(Number(now)+9*3600000),minutes=date.getUTCHours()*60+date.getUTCMinutes();
+    if(item.window==='trolley')return minutes>=720?{text:'販売時間内',active:true}:{text:'12:00から販売',active:false};
+    if(item.window==='party')return (minutes>=720&&minutes<840)||(minutes>=1080&&minutes<1200)?{text:'開催時間内',active:true}:{text:minutes<720?'12:00 / 18:00開始':minutes<1080?'次回18:00':'本日分は終了',active:false};
+    if(item.window==='weekend-hunt'){const p=period('friday',now);return {text:Number(now)<p.start+3*DAY?'開催期間内':'次回 金曜5:00',active:Number(now)<p.start+3*DAY};}
+    if(item.window==='guild-arena')return {text:date.getUTCDay()===6?'本日20:15開始':'土曜20:15開始',active:false};
+    return null;
+  }
+  return {DAY,period,cycle,blank,normalize,all,checked,setChecked,enabled,stats,windowStatus};
+});
+</script><script>(()=>{
+  'use strict';
+  const C=MHOChecklist,D=CHECKLIST_DATA,KEY='mho-checklist-v1',$=id=>document.getElementById(id);
+  const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let state=C.blank(),undo=null,catalogKey='',clockKey='',toastTimer;
+  const clone=value=>JSON.parse(JSON.stringify(value));
+  function load(){try{const raw=localStorage.getItem(KEY);state=C.normalize(raw?JSON.parse(raw):null,D);$('storageStatus').textContent='チェック・表示設定・メモは、このブラウザに自動保存されます。';$('storageStatus').classList.remove('error');}catch(e){$('storageStatus').textContent='保存データを読み込めませんでした。現在の操作はこのページ内で利用できます。';$('storageStatus').classList.add('error');}}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(state));$('storageStatus').textContent='チェック・表示設定・メモは、このブラウザに自動保存されます。';$('storageStatus').classList.remove('error');}catch(e){$('storageStatus').textContent='ブラウザに保存できません。このページを閉じると今回の変更が失われます。';$('storageStatus').classList.add('error');}}
+  function announce(message){$('status').textContent=message;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('status').textContent='',4500);}
+  function change(fn,message){undo=clone(state);fn();save();render();if(message)announce(message);}
+  function format(time,withYear=false){const date=new Date(time+9*3600000),day=['日','月','火','水','木','金','土'][date.getUTCDay()];return `${withYear?date.getUTCFullYear()+'/':''}${date.getUTCMonth()+1}/${date.getUTCDate()}（${day}）${String(date.getUTCHours()).padStart(2,'0')}:${String(date.getUTCMinutes()).padStart(2,'0')}`;}
+  function sourceMarkup(item){return (item.sources||[]).map(id=>D.sources[id]).filter(Boolean).map(s=>`<a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>`).join('');}
+  function buildCatalog(items){
+    const key=items.map(item=>item.id+item.title).join('|');if(key===catalogKey)return;catalogKey=key;
+    const openIds=new Set([...document.querySelectorAll('.task-details[open]')].map(node=>node.dataset.for));
+    for(const scope of ['daily','weekly']){
+      const groups=new Map();for(const item of items.filter(item=>item.scope===scope)){if(!groups.has(item.group))groups.set(item.group,[]);groups.get(item.group).push(item);}
+      $(scope+'Items').innerHTML=[...groups].map(([group,tasks])=>`<div class="task-group"><h3>${escape(group)}</h3>${tasks.map(item=>`<article class="task" data-task="${item.id}"><label class="task-label"><input type="checkbox" data-check="${item.id}" id="check-${item.id}"><span class="task-title">${escape(item.title)}</span></label><p class="task-description">${escape(item.detail)}</p><div class="task-flags">${item.missable?'<span class="badge warning">見逃し注意</span>':''}${item.paid?'<span class="badge paid">課金関連・任意</span>':''}${item.habit?'<span class="badge">巡回記録</span>':''}${item.cycle==='friday'?'<span class="badge">金曜更新</span>':''}${item.window?'<span class="badge window-status"></span>':''}</div><div class="task-actions"><details class="task-details" data-for="${item.id}"${openIds.has(item.id)?' open':''}><summary>${state.notes[item.id]?'メモあり・詳細':'詳細・メモ'}</summary><label>メモ（周期が変わっても残ります）<textarea data-note="${item.id}" maxlength="500" rows="2" placeholder="残ったモンスター、買う物、交換期限など">${escape(state.notes[item.id]||'')}</textarea></label>${item.sources?.length?'<p class="task-sources">'+sourceMarkup(item)+'</p>':''}</details><button type="button" class="task-hide" data-hide="${item.id}" aria-label="${escape(item.title)}：この項目は今後表示しない">この項目は今後表示しない</button></div></article>`).join('')}</div>`).join('');
+    }
+    $('visibilityLists').innerHTML=['daily','weekly'].map(scope=>`<section><h3>${scope==='daily'?'デイリー':'ウィークリー'}</h3>${items.filter(item=>item.scope===scope).map(item=>`<div class="visibility-item"><label><input type="checkbox" data-visible="${item.id}"><span>${escape(item.title)}</span></label>${item.custom?`<button type="button" data-delete="${item.id}" aria-label="${escape(item.title)}を削除">削除</button>`:''}</div>`).join('')}</section>`).join('');
+  }
+  function render(){
+    const now=Date.now(),items=C.all(D,state);buildCatalog(items);
+    const daily=C.period('daily',now),weekly=C.period('weekly',now);
+    $('dailyReset').textContent=format(daily.end);$('weeklyReset').textContent=format(weekly.end);
+    $('dailyPeriod').textContent=`${format(daily.start,true)} からの記録`;
+    $('weeklyPeriod').textContent=`${format(weekly.start,true)} からの記録 / 金曜更新の2項目は別周期`;
+    for(const item of items){
+      const row=document.querySelector(`[data-task="${item.id}"]`),done=C.checked(state,item,now),visible=C.enabled(state,item)&&(!state.settings.unfinished||!done)&&(!state.settings.missable||item.missable);
+      row.hidden=!visible;row.classList.toggle('is-done',done);row.querySelector('[data-check]').checked=done;
+      const flag=row.querySelector('.window-status'),window=C.windowStatus(item,now);if(flag&&window){flag.textContent=window.text;flag.classList.toggle('active',window.active);}
+      row.querySelector('.task-flags').hidden=!row.querySelector('.badge');
+      document.querySelector(`[data-visible="${item.id}"]`).checked=!state.hidden.includes(item.id);
+    }
+    for(const group of document.querySelectorAll('.task-group'))group.hidden=![...group.querySelectorAll('.task')].some(row=>!row.hidden);
+    for(const scope of ['daily','weekly']){const progress=C.stats(state,items.filter(item=>item.scope===scope),now);$(scope+'Count').textContent=`${progress.done} / ${progress.total}`;$(scope+'Progress').max=progress.total||1;$(scope+'Progress').value=progress.done;$(scope+'Empty').hidden=[...$(scope+'Items').querySelectorAll('.task')].some(row=>!row.hidden);}
+    $('unfinishedFilter').checked=state.settings.unfinished;$('missableFilter').checked=state.settings.missable;$('hidePaid').checked=state.settings.hidePaid;$('undo').disabled=!undo;
+    clockKey=[daily.key,weekly.key,C.period('friday',now).key,...items.map(item=>C.windowStatus(item,now)?.text||'')].join('|');
+  }
+  function itemById(id){return C.all(D,state).find(item=>item.id===id);}
+  document.addEventListener('change',event=>{
+    const node=event.target;
+    if(node.matches('[data-check]')){const item=itemById(node.dataset.check);if(item)change(()=>C.setChecked(state,item,node.checked,Date.now()));}
+    if(node.matches('[data-visible]'))change(()=>{state.hidden=state.hidden.filter(id=>id!==node.dataset.visible);if(!node.checked)state.hidden.push(node.dataset.visible);});
+  });
+  let noteEditing=null;
+  document.addEventListener('focusin',event=>{if(event.target.matches('[data-note]'))noteEditing={id:event.target.dataset.note,before:clone(state),changed:false};});
+  document.addEventListener('input',event=>{
+    if(!event.target.matches('[data-note]'))return;const id=event.target.dataset.note;
+    if(noteEditing?.id===id&&!noteEditing.changed){undo=noteEditing.before;noteEditing.changed=true;$('undo').disabled=false;}
+    state.notes[id]=event.target.value.slice(0,500);save();event.target.closest('details').querySelector('summary').textContent=state.notes[id]?'メモあり・詳細':'詳細・メモ';
+  });
+  for(const [id,key]of [['unfinishedFilter','unfinished'],['missableFilter','missable'],['hidePaid','hidePaid']])$(id).addEventListener('change',()=>change(()=>state.settings[key]=$(id).checked));
+  $('undo').addEventListener('click',()=>{if(!undo)return;state=undo;undo=null;catalogKey='';save();render();announce('直前の操作を戻しました');});
+  $('addTask').addEventListener('submit',event=>{event.preventDefault();const title=$('customTitle').value.trim();if(!title){$('customTitle').focus();return;}if(state.custom.length>=100){announce('自分の項目は100件まで追加できます');return;}const id='custom-'+(typeof crypto.randomUUID==='function'?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));change(()=>state.custom.push({id,scope:$('customScope').value,group:'自分の項目',title:title.slice(0,100),detail:'自分で追加したチェック項目。',custom:true}),'項目を追加しました');$('customTitle').value='';$('customTitle').focus();});
+  document.addEventListener('click',event=>{
+    const hide=event.target.closest('[data-hide]');
+    if(hide&&itemById(hide.dataset.hide)){
+      const buttons=[...document.querySelectorAll('.task:not([hidden]) [data-hide]')],index=buttons.indexOf(hide),next=buttons[index+1]||buttons[index-1];
+      change(()=>{if(!state.hidden.includes(hide.dataset.hide))state.hidden.push(hide.dataset.hide);},'非表示にしました。「項目の表示・追加」で戻せます');
+      (next||$('undo')).focus();
+    }
+    const reset=event.target.closest('[data-reset]');if(reset)change(()=>{for(const item of C.all(D,state).filter(item=>item.scope===reset.dataset.reset))C.setChecked(state,item,false,Date.now());},'チェックを外しました。「直前の操作を戻す」で取り消せます');
+    const remove=event.target.closest('[data-delete]');if(remove){const id=remove.dataset.delete;change(()=>{state.custom=state.custom.filter(item=>item.id!==id);state.hidden=state.hidden.filter(value=>value!==id);delete state.checks[id];delete state.notes[id];},'項目を削除しました。「直前の操作を戻す」で取り消せます');}
+  });
+  $('sourceLinks').className='source-links';$('sourceLinks').innerHTML=Object.values(D.sources).map(s=>`<a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.label)}</a>`).join('');
+  function tick(){const now=Date.now(),items=C.all(D,state),key=[C.period('daily',now).key,C.period('weekly',now).key,C.period('friday',now).key,...items.map(item=>C.windowStatus(item,now)?.text||'')].join('|');if(key!==clockKey){render();announce('更新時刻に合わせて表示を更新しました');}}
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick();});window.addEventListener('focus',tick);
+  window.addEventListener('storage',event=>{if(event.key===KEY||event.key===null){load();undo=null;catalogKey='';render();}});
+  load();render();setInterval(tick,30000);
+})();
+</script></body></html>
